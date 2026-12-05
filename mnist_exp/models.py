@@ -69,6 +69,7 @@ MODEL_CONFIGS: dict[str, Callable[[], nn.Module]] = {
     "1b_MLP_wide": lambda: MLP(hidden=512),
     "2_SimpleCNN": lambda: CNN(use_bn=False, p_drop=0.0),
     "3_CNN_BN": lambda: CNN(use_bn=True, p_drop=0.0),
+    "3b_CNN_Dropout": lambda: CNN(use_bn=False, p_drop=0.3),
     "4_CNN_Full": lambda: CNN(use_bn=True, p_drop=0.3),
 }
 
